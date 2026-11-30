@@ -4,7 +4,7 @@
 <p align="center">
   <img width="500" height="50" src="https://64.media.tumblr.com/84df4a968ed46a207fc16c0f3be35982/e3ae1c821793bdd1-7f/s400x600/5fc0bc932b073b2e5ec55c0848dc1871b25d7a87.pnj">
   </p> 
-<p align="center"> .՞˖࣪  🫐 ー ` Even if I puke, I'll be next to you . . . ` ˒ ︶ ꒷꒦
+<p align="center"> .՞˖࣪  🫐 ` ー Even if I puke, I'll be next to you . . . ` ˒ ︶ ꒷꒦
 </p>
 </p> 
 <p align="center">
