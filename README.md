@@ -4,10 +4,10 @@
 <p align="center"> ˚₊⊹ ⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ ₊˚⊹
   </p> 
 <p align="center">
-  <img width="500" height="350" src="https://cdn.discordapp.com/attachments/1009782145486700564/1576830522045235283/Untitled112_20261129170233.png?ex=6b0e595c&is=6b0d07dc&hm=3a70a7a8f1616a4a5479a6df45230d2ad162f5f9be6ce0e66bf650363085ed3b&">
+  <img width="300" height="200" src="https://cdn.discordapp.com/attachments/1009782145486700564/1576830522045235283/Untitled112_20261129170233.png?ex=6b0e595c&is=6b0d07dc&hm=3a70a7a8f1616a4a5479a6df45230d2ad162f5f9be6ce0e66bf650363085ed3b&">
 </p> 
 <p align="center"> ꒰ ⋆ ˚ ꩜ ｡ּ W!P . . . ー .ᐟ ˙ . ꒷ :cake: . 𖦹˙ ꒱ 
 </p> 
 <p align="center">
-  <img width="500" height="350" src="https://cdn.discordapp.com/attachments/1009782145486700564/1576830522410270810/Untitled112_20261129170217.png?ex=6b0e595c&is=6b0d07dc&hm=fb96d033cc29e119d2fbf7d3d690b60b4ab6fbc63f290eb7190142b7e0c12474&">
+  <img width="300" height="200" src="https://cdn.discordapp.com/attachments/1009782145486700564/1576830522410270810/Untitled112_20261129170217.png?ex=6b0e595c&is=6b0d07dc&hm=fb96d033cc29e119d2fbf7d3d690b60b4ab6fbc63f290eb7190142b7e0c12474&">
   <p align="center"> ˚₊⊹ ⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ ₊˚⊹
